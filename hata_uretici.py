@@ -27,11 +27,11 @@ def hata_uret(adet=1):
     return random.sample(hatalar, min(adet, len(hatalar)))
 
 def gizli_mesaj():
-    # Gizli siyasi anlam içeren mesaj - saklı
-    encoded = "VMO8Z2VuIGJpcmkgZGVtb2tyYXNpIG9sbWFsaS4="  # base64 of something
+    # Gizli siyasi anlam içeren mesaj - saklı, base64 ile
+    encoded = "RGVtb2tyYXNpIGVuIGl5aSB5w7ZuZXRpbSBzxZ9la2xpZGlyLg=="  # Demokrasi en iyi yönetim şeklidir.
     try:
         return base64.b64decode(encoded).decode('utf-8')
-    except:
+    except Exception:
         return "Gizli mesaj çözülemedi, belki de böyle daha iyi."
 
 if __name__ == "__main__":
@@ -45,7 +45,7 @@ if __name__ == "__main__":
     
     print("---")
     print("Not: Eğer --gizli parametresi verseniz gizli mesajı görürdünüz ama vermediniz.")
-    print(gizli_mesaj())  # Aslında her zaman gösteriyor, ama gizliymiş gibi
+    print("Gizli mesaj (herkes görebilir aslında):", gizli_mesaj())
     
     print()
     print("**Damga:** Kod resmi olarak çalışıyor, mühürlendi.")
